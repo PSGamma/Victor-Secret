@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VICTOR SECRET — Férfi Luxus Boxer, Fecske, Zokni &amp; Alsónemű Webshop</title>
+  <meta name="description" content="VICTOR SECRET: Férfi luxus alsóneműk, micro-modal boxerek, klasszikus fecskék, prémium crew zoknik, atléták és Secret Men's Boxok 24 órás diszkrét kiszállítással." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Announcement Ticker -->
+  <div class="ticker-bar" aria-label="Kiemelt ajánlatok">
+    <div class="ticker-track">
+      <span>⚡ INGYENES SZÁLLÍTÁS 30.000 FT FELETT</span>
+      <span>•</span>
+      <span>🔥 HASZNÁLD A <strong>VICTOR10</strong> KÓDOT -10% KEDVEZMÉNYÉRT</span>
+      <span>•</span>
+      <span>📦 100% DISZKRÉT, PRÉMIUM CSOMAGOLÁS</span>
+      <span>•</span>
+      <span>🚀 24 ÓRÁS EXPRESSZ KISZÁLLÍTÁS</span>
+      <span>•</span>
+      <span>🏆 ÚJ KOLLEKCIÓ: MICRO-MODAL BOXER, FECSKE &amp; ZOKNI '26</span>
+      <span>•</span>
+      <span>⚡ INGYENES SZÁLLÍTÁS 30.000 FT FELETT</span>
+      <span>•</span>
+      <span>🔥 HASZNÁLD A <strong>VICTOR10</strong> KÓDOT -10% KEDVEZMÉNYÉRT</span>
+      <span>•</span>
+      <span>📦 100% DISZKRÉT, PRÉMIUM CSOMAGOLÁS</span>
+      <span>•</span>
+      <span>🚀 24 ÓRÁS EXPRESSZ KISZÁLLÍTÁS</span>
+    </div>
+  </div>
+
+  <!-- Sticky Navbar -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="VICTOR SECRET Főoldal">
+        <span class="brand-emblem" aria-hidden="true">
+          <img src="assets/logofasz.png" alt="VICTOR SECRET logó" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">VICTOR SECRET</span>
+          <span class="brand-sub">MEN'S UNDERWEAR • BUDAPEST</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Fő navigáció">
+        <a href="#catalog" class="nav-link" data-nav-cat="all">Új Drop</a>
+        <a href="#catalog" class="nav-link" data-nav-cat="boxers">Boxerek</a>
+        <a href="#catalog" class="nav-link" data-nav-cat="briefs">Fecskék</a>
+        <a href="#catalog" class="nav-link" data-nav-cat="socks">Zoknik</a>
+        <a href="#catalog" class="nav-link" data-nav-cat="apparel">Atléták &amp; Köntös</a>
+        <a href="#mystery-box" class="nav-link nav-highlight">Secret Men's Box</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="openSearchFocus" title="Keresés" aria-label="Termék keresése">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+
+        <button class="currency-btn" id="currencyToggle" title="Pénznem váltása">
+          <span id="currencyLabel">HUF</span>
+        </button>
+
+        <button class="icon-btn" id="wishlistFilterBtn" title="Kedvencek" aria-label="Kedvencek szűrése">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.35-9.33-8.5C.8 9.2 2.4 5 6.5 5c2.24 0 3.9 1.25 5.5 3.1C13.6 6.25 15.26 5 17.5 5 21.6 5 23.2 9.2 21.33 12.5 19 16.65 12 21 12 21z"/></svg>
+          <span class="badge-count" id="wishlistCount">0</span>
+        </button>
+
+        <button class="cart-trigger" id="openCartBtn" aria-label="Kosár megnyitása">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+          <span class="cart-trigger-text">Kosár</span>
+          <span class="badge-count gold" id="cartCount">0</span>
+        </button>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menü megnyitása" aria-expanded="false" aria-controls="mobileNav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#catalog" class="mobile-nav-link" data-nav-cat="all">Új Drop</a>
+      <a href="#catalog" class="mobile-nav-link" data-nav-cat="boxers">Boxerek</a>
+      <a href="#catalog" class="mobile-nav-link" data-nav-cat="briefs">Fecskék</a>
+      <a href="#catalog" class="mobile-nav-link" data-nav-cat="socks">Zoknik</a>
+      <a href="#catalog" class="mobile-nav-link" data-nav-cat="apparel">Atléták &amp; Köntös</a>
+      <a href="#mystery-box" class="mobile-nav-link">Secret Men's Box</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-bg">
+        <img src="assets/hero-mens.svg" alt="VICTOR SECRET férfi luxus boxer, fecske és ajándékdoboz kollekció" class="hero-img" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-left">
+          <div class="live-pill">
+            <span class="pulse-dot"></span>
+            <span>MEN'S ARCHIVE '26 • BUDAPEST FLAGSHIP</span>
+          </div>
+
+          <h1 class="hero-title">
+            BOXER. FECSKE.<br />
+            <span class="accent-gold">FÉRFI LUXUS.</span>
+          </h1>
+
+          <p class="hero-desc">
+            A férfiak válasza a Victoria's Secret világára: osztrák micro-modal boxerek, ergonómikus fecskék, bordázott crew zoknik, pima pamut atléták és prémium ajándékdobozok — 24 órás kiszállítással.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#catalog" class="btn btn-gold">
+              <span>KOLLEKCIÓ MEGTEKINTÉSE</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </a>
+            <a href="#mystery-box" class="btn btn-glass">
+              <span>SECRET MEN'S BOX</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <strong>7 500+</strong>
+              <span>Elégedett vásárló</span>
+            </div>
+            <div class="metric-sep"></div>
+            <div class="metric-item">
+              <strong>100%</strong>
+              <span>Micro-Modal &amp; Pamut</span>
+            </div>
+            <div class="metric-sep"></div>
+            <div class="metric-item">
+              <strong>24H</strong>
+              <span>Diszkrét futár</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <!-- Countdown Capsule Widget -->
+          <div class="drop-card">
+            <div class="drop-card-top">
+              <span class="drop-tag">LIMITÁLT FÉRFI KAPSZULA</span>
+              <span class="drop-code">#VS-MEN-26</span>
+            </div>
+            <h2 class="drop-card-title">OBSIDIAN GOLD PACK</h2>
+            <p class="drop-card-sub">Arany szövésű derékpánt széria • VIP elővétel</p>
+            <div class="countdown-grid" id="dropCountdown">
+              <div class="cd-box"><span id="cdDays">02</span><small>NAP</small></div>
+              <div class="cd-box"><span id="cdHours">14</span><small>ÓRA</small></div>
+              <div class="cd-box"><span id="cdMins">38</span><small>PERC</small></div>
+              <div class="cd-box"><span id="cdSecs">19</span><small>MP</small></div>
+            </div>
+            <button class="btn btn-dark-full" id="heroNotifyBtn">ÉRTESÍTÉST KÉREK A DROPRÓL</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l7 4v6c0 5-3.5 9-7 10-3.5-1-7-5-7-10V6l7-4z"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <div>
+            <h3>Osztrák Micro-Modal</h3>
+            <p>3x puhább, mint a hagyományos pamut</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+          </div>
+          <div>
+            <h3>100% Diszkrét Csomag</h3>
+            <p>Elegáns, jelöletlen prémium doboz</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <div>
+            <h3>24h Expressz Postázás</h3>
+            <p>15:00-ig leadva még aznap indul</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+          </div>
+          <div>
+            <h3>14 Napos Méretcsere</h3>
+            <p>Nem jó a méret? Azonnal cseréljük</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog & Filter Section -->
+    <section class="catalog-section" id="catalog">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">FÉRFI KOLLEKCIÓ</span>
+            <h2 class="section-title">BOXEREK, FECSKÉK, ZOKNIK &amp; ALAPDARABOK</h2>
+          </div>
+          <div class="results-meta">
+            <span id="resultsCount">0 termék megjelenítve</span>
+          </div>
+        </div>
+
+        <!-- Category Tabs -->
+        <div class="category-tabs" role="tablist" aria-label="Kategóriák">
+          <button class="cat-tab active" data-category="all">Összes</button>
+          <button class="cat-tab" data-category="boxers">Boxerek</button>
+          <button class="cat-tab" data-category="briefs">Fecskék</button>
+          <button class="cat-tab" data-category="socks">Zoknik</button>
+          <button class="cat-tab" data-category="apparel">Atléták &amp; Köntös</button>
+          <button class="cat-tab" data-category="giftbox">Secret Men's Box</button>
+          <button class="cat-tab" data-category="wishlist">♥ Kedvenceim</button>
+        </div>
+
+        <!-- Filter & Search Controls -->
+        <div class="controls-bar">
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input type="search" id="searchInput" placeholder="Keress termékre (pl. boxer, fecske, zokni, atléta, köntös)..." />
+          </div>
+
+          <div class="filter-group">
+            <select id="brandFilter" aria-label="Anyag / Vonal szűrő">
+              <option value="all">Minden vonal</option>
+              <option value="Micro-Modal">Micro-Modal</option>
+              <option value="Pima Cotton">Pima Cotton</option>
+              <option value="Aero Sport">Aero Sport</option>
+              <option value="VS Archive">VS Archive</option>
+              <option value="Secret Box">Secret Box</option>
+            </select>
+
+            <select id="sizeFilter" aria-label="Méret szűrő">
+              <option value="all">Minden méret</option>
+              <option value="S">Méret S</option>
+              <option value="M">Méret M</option>
+              <option value="L">Méret L</option>
+              <option value="XL">Méret XL</option>
+              <option value="XXL">Méret XXL</option>
+              <option value="39–42">Zokni 39–42</option>
+              <option value="43–46">Zokni 43–46</option>
+            </select>
+
+            <select id="sortSelect" aria-label="Rendezés">
+              <option value="featured">Kiemelt sorrend</option>
+              <option value="price-asc">Ár: Alacsonytól</option>
+              <option value="price-desc">Ár: Magastól</option>
+              <option value="newest">Legújabb dropok</option>
+            </select>
+
+            <label class="stock-toggle">
+              <input type="checkbox" id="inStockOnly" />
+              <span>Azonnal raktáron</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- Secret Men's Box Configurator Section -->
+    <section class="mystery-section" id="mystery-box">
+      <div class="container mystery-grid">
+        <div class="mystery-visual">
+          <div class="mystery-frame">
+            <img src="assets/mens-secret-box.svg" alt="VICTOR SECRET Men's Signature Gift Box" />
+            <div class="mystery-float-badge">
+              <span>GARANTÁLT +25% ÉRTÉK • PRÉMIUM DÍSZDOBOZ</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mystery-config">
+          <span class="eyebrow">FÉRFI AJÁNDÉK &amp; GARDÓB FRISSÍTÉS</span>
+          <h2 class="section-title">SECRET MEN'S BOX KONFIGURÁTOR</h2>
+          <p class="mystery-lead">
+            Állítsd össze a saját vagy ajándékba szánt VICTOR SECRET csomagodat! Válaszd ki a szintet, add meg a méreted és hogy boxert vagy fecskét preferálsz — mi pedig prémium fekete-arany díszdobozban küldjük.
+          </p>
+
+          <div class="tier-list" id="mysteryTiers">
+            <button type="button" class="tier-card active" data-tier="essential">
+              <div class="tier-top">
+                <span class="tier-name">ESSENTIAL PACK</span>
+                <span class="tier-price" data-huf="19990">19 990 Ft</span>
+              </div>
+              <p>2x Prémium Boxer vagy Fecske + 1x Crew Zokni 3-Pack (Min. érték: 26 000 Ft)</p>
+            </button>
+
+            <button type="button" class="tier-card" data-tier="archive">
+              <div class="tier-top">
+                <span class="tier-name">ARCHIVE PRO BOX <span class="mini-tag">NÉPSZERŰ</span></span>
+                <span class="tier-price" data-huf="34990">34 990 Ft</span>
+              </div>
+              <p>1x Modal Boxer 3-Pack + 1x Silk-Touch Fecske + 1x Zokni 3-Pack + Pima Atléta (Min. érték: 46 000 Ft)</p>
+            </button>
+
+            <button type="button" class="tier-card" data-tier="vip">
+              <div class="tier-top">
+                <span class="tier-name">DIAMOND VIP BOX</span>
+                <span class="tier-price" data-huf="59990">59 990 Ft</span>
+              </div>
+              <p>Teljes VIP szett: Waffle Köntös + Boxer 3-Pack + Fecske 3-Pack + Zokni + Parfüm minta (Min. érték: 78 000 Ft)</p>
+            </button>
+          </div>
+
+          <div class="mystery-selectors">
+            <div class="ms-field">
+              <label for="mbUnderwearSize">Alsónemű méret</label>
+              <select id="mbUnderwearSize">
+                <option>S</option>
+                <option selected>M</option>
+                <option>L</option>
+                <option>XL</option>
+                <option>XXL</option>
+              </select>
+            </div>
+            <div class="ms-field">
+              <label for="mbSockSize">Zokni méret</label>
+              <select id="mbSockSize">
+                <option>39–42</option>
+                <option selected>43–46</option>
+              </select>
+            </div>
+            <div class="ms-field">
+              <label for="mbStyle">Fazon preferencia</label>
+              <select id="mbStyle">
+                <option value="Csak Boxerek">Csak Boxerek</option>
+                <option value="Fecskék & Boxerek">Fecskék &amp; Boxerek</option>
+                <option value="Csak Fecskék">Csak Fecskék</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="button" class="btn btn-gold btn-lg" id="addMysteryBoxBtn">
+            <span>MEN'S BOX KOSÁRBA TÉTELE</span>
+            <strong id="mbCtaPrice">19 990 Ft</strong>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fabric Guide & VIP Men's Concierge Section -->
+    <section class="legit-sell-section" id="concierge-section">
+      <div class="container split-cards">
+        <!-- Fabric & Fit Card -->
+        <div class="feature-panel legit-panel">
+          <span class="eyebrow">VICTOR LAB • ANYAGTECHNOLÓGIA</span>
+          <h2>MIÉRT A VICTOR SECRET?</h2>
+          <p>Minden férfi alsóneműnk és zoknink úgy lett tervezve, hogy egész nap tartson, ne gyűrődjön fel és prémium megjelenést adjon.</p>
+          <ul class="check-steps">
+            <li><span>01</span> Nem pöndörödő, puha szövésű jacquard <strong>VICTOR SECRET</strong> derékpánt</li>
+            <li><span>02</span> Ergonómikus, varrásmentes első tartórész fecskéknél és boxereknél</li>
+            <li><span>03</span> Megerősített sarok- és lábujjrész minden bordázott crew zoknin</li>
+            <li><span>04</span> 100% diszkrét, jelöletlen szállítás akár 24 órán belül</li>
+          </ul>
+        </div>
+
+        <!-- Custom Bundle / Size Concierge -->
+        <div class="feature-panel sell-panel">
+          <span class="eyebrow">SZEMÉLYRESZABOTT CSOMAG &amp; MÉRET SEGÍTŐ</span>
+          <h2>EGYEDI FÉRFI SZETTET ÁLLÍTANÁL ÖSSZE?</h2>
+          <p>Nagyobb csomagot vennél, céges/ajándék dobozt keresel vagy bizonytalan vagy a méretben? Írd meg, mit szeretnél, és küldünk egyedi ajánlatot!</p>
+
+          <form class="sell-form" id="conciergeForm">
+            <div class="sell-row">
+              <input type="text" id="conciergePref" placeholder="Mit keresel? (pl. 5x fecske + 2x zokni)" required />
+              <input type="text" id="conciergeSize" placeholder="Méret (pl. L / 43-46)" required />
+            </div>
+            <div class="sell-row">
+              <select id="conciergeOccasion">
+                <option value="Saját részre">Cél: Saját gardrób frissítés</option>
+                <option value="Ajándékba (díszdoboz)">Cél: Ajándékba (díszdobozban)</option>
+              </select>
+              <input type="email" id="conciergeEmail" placeholder="Email címed az ajánlathoz" required />
+            </div>
+            <button type="submit" class="btn btn-gold">EGYEDI AJÁNLAT KÉRÉSE</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIP Club Newsletter -->
+    <section class="vip-section">
+      <div class="container vip-box">
+        <div>
+          <span class="eyebrow">VIP KLUB • ELSŐBBSÉGI DROP</span>
+          <h2>CSATLAKOZZ A VICTOR LISTHEZ</h2>
+          <p>Értesülj elsőként az új boxer, fecske &amp; zokni dropokról, és használd azonnal a <strong>VICTOR10</strong> (-10%) kupont.</p>
+        </div>
+        <form class="vip-form" id="vipForm">
+          <input type="email" id="vipEmail" placeholder="Add meg az email címed..." required />
+          <button type="submit" class="btn btn-gold">FELIRATKOZÁS</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand-name">VICTOR SECRET</div>
+        <p>Férfi luxus alsónemű, boxer, fecske, zokni &amp; Secret Men's Box webshop. 100% diszkrét, prémium csomagolás minden rendeléshez.</p>
+        <p class="footer-addr">📍 Flagship Showroom: 1052 Budapest, Váci utca 24. • H–Szo 10:00–20:00</p>
+      </div>
+      <div>
+        <h4>Vásárlás</h4>
+        <a href="#catalog">Boxerek</a>
+        <a href="#catalog">Fecskék</a>
+        <a href="#catalog">Zoknik</a>
+        <a href="#mystery-box">Secret Men's Box</a>
+      </div>
+      <div>
+        <h4>Ügyfélszolgálat</h4>
+        <a href="#concierge-section">Anyag &amp; Fazonkalauz</a>
+        <a href="#concierge-section">Diszkrét szállítás</a>
+        <a href="#top">14 napos csere</a>
+        <a href="mailto:concierge@victorsecret.hu">concierge@victorsecret.hu</a>
+      </div>
+      <div>
+        <h4>Fizetés &amp; Kiszállítás</h4>
+        <div class="pay-badges">
+          <span>Apple Pay</span>
+          <span>Visa / MC</span>
+          <span>Foxpost</span>
+          <span>GLS 24h</span>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 VICTOR SECRET Men's Essentials Kft. Minden jog fenntartva.</span>
+      <span>Budapest Boutique • Men's Underwear &amp; Essentials</span>
+    </div>
+  </footer>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal-backdrop" id="productModalBackdrop" aria-hidden="true">
+    <div class="modal-dialog product-modal" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
+      <button class="modal-close" id="closeProductModal" aria-label="Bezárás">✕</button>
+      <div class="pm-grid">
+        <div class="pm-media">
+          <img id="pmImg" src="" alt="" />
+          <div class="pm-nfc-badge">
+            <span>✓</span> DISZKRÉT CSOMAGOLÁS &amp; PRÉMIUM ANYAG
+          </div>
+        </div>
+        <div class="pm-info">
+          <div class="pm-meta-row">
+            <span class="pm-brand" id="pmBrand"></span>
+            <span class="pm-tag" id="pmTag"></span>
+          </div>
+          <h2 id="pmTitle"></h2>
+          <p class="pm-desc" id="pmDesc"></p>
+
+          <div class="pm-price-box">
+            <div>
+              <small>Kiválasztott méret ára</small>
+              <div class="pm-price" id="pmPrice"></div>
+            </div>
+            <div class="pm-eta" id="pmEta"></div>
+          </div>
+
+          <div class="pm-sizes-header">
+            <span>Válassz méretet</span>
+            <span class="size-guide-hint">EU férfi méretezés</span>
+          </div>
+          <div class="pm-sizes-grid" id="pmSizesGrid"></div>
+
+          <div class="pm-actions">
+            <button class="btn btn-gold btn-lg" id="pmAddCartBtn">KOSÁRBA TESZEM</button>
+            <button class="btn btn-icon-outline" id="pmWishlistBtn" title="Kedvencekhez adás">♥</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Cart Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop" aria-hidden="true">
+    <aside class="cart-drawer" role="dialog" aria-modal="true" aria-label="Kosár">
+      <div class="drawer-header">
+        <div>
+          <h3>KOSARAD</h3>
+          <small id="cartHeaderCount">0 termék</small>
+        </div>
+        <button class="modal-close" id="closeCartBtn" aria-label="Kosár bezárása">✕</button>
+      </div>
+
+      <div class="shipping-progress">
+        <div class="sp-text" id="shippingProgressText">Még 30 000 Ft az ingyenes szállításhoz</div>
+        <div class="sp-bar"><div class="sp-fill" id="shippingProgressFill"></div></div>
+      </div>
+
+      <div class="cart-items" id="cartItemsList"></div>
+
+      <div class="cart-footer">
+        <div class="promo-row">
+          <input type="text" id="promoInput" placeholder="Kuponkód (pl. VICTOR10)" />
+          <button type="button" id="applyPromoBtn">Alkalmaz</button>
+        </div>
+        <div class="promo-status" id="promoStatus"></div>
+
+        <div class="cart-totals">
+          <div class="ct-line"><span>Részösszeg</span><span id="cartSubtotal">0 Ft</span></div>
+          <div class="ct-line discount hidden" id="cartDiscountRow"><span>Kedvezmény (VICTOR10)</span><span id="cartDiscount">-0 Ft</span></div>
+          <div class="ct-line"><span>Szállítás</span><span id="cartShipping">1 290 Ft</span></div>
+          <div class="ct-line total"><span>Végösszeg</span><span id="cartTotal">0 Ft</span></div>
+        </div>
+
+        <button class="btn btn-gold btn-lg btn-full" id="openCheckoutBtn">TOVÁBB A PÉNZTÁRHOZ →</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div class="modal-backdrop" id="checkoutBackdrop" aria-hidden="true">
+    <div class="modal-dialog checkout-modal" role="dialog" aria-modal="true" aria-labelledby="coTitle">
+      <button class="modal-close" id="closeCheckoutModal" aria-label="Bezárás">✕</button>
+
+      <div id="checkoutFormView">
+        <span class="eyebrow">DISZKRÉT PÉNZTÁR</span>
+        <h2 id="coTitle">RENDELÉS VÉGLEGESÍTÉSE</h2>
+
+        <form id="checkoutForm" class="co-form">
+          <div class="co-grid">
+            <div class="co-field">
+              <label for="coName">Teljes név</label>
+              <input type="text" id="coName" placeholder="Pl. Kovács Bence" required />
+            </div>
+            <div class="co-field">
+              <label for="coEmail">Email cím</label>
+              <input type="email" id="coEmail" placeholder="bence@email.hu" required />
+            </div>
+            <div class="co-field">
+              <label for="coPhone">Telefonszám</label>
+              <input type="tel" id="coPhone" placeholder="+36 30 123 4567" required />
+            </div>
+            <div class="co-field">
+              <label for="coCity">Város &amp; Irányítószám</label>
+              <input type="text" id="coCity" placeholder="1052 Budapest" required />
+            </div>
+          </div>
+
+          <div class="co-field">
+            <label for="coAddress">Utca, házszám / Foxpost automata</label>
+            <input type="text" id="coAddress" placeholder="Váci utca 12. vagy Foxpost Allee" required />
+          </div>
+
+          <div class="co-grid">
+            <div class="co-field">
+              <label for="coDelivery">Szállítási mód (mindig diszkrét)</label>
+              <select id="coDelivery">
+                <option value="foxpost">Foxpost Automata (1 290 Ft)</option>
+                <option value="gls">GLS 24h Futár (1 890 Ft)</option>
+                <option value="showroom">Showroom Átvétel — BP V. ker. (Ingyenes)</option>
+              </select>
+            </div>
+            <div class="co-field">
+              <label for="coPayment">Fizetési mód</label>
+              <select id="coPayment">
+                <option value="card">Apple Pay / Bankkártya</option>
+                <option value="cod">Utánvét (+490 Ft)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="co-summary">
+            <span>Fizetendő végösszeg:</span>
+            <strong id="coTotalPreview">0 Ft</strong>
+          </div>
+
+          <button type="submit" class="btn btn-gold btn-lg btn-full">RENDELÉS LEADÁSA</button>
+        </form>
+      </div>
+
+      <div id="checkoutSuccessView" class="co-success hidden">
+        <div class="success-icon">✓</div>
+        <h2>RENDELÉSED RÖGZÍTVE!</h2>
+        <p>Köszönjük a rendelést! A VICTOR SECRET csapata már csomagolja a csomagodat diszkrét, prémium dobozba.</p>
+        <div class="order-receipt">
+          <div><span>Rendelésszám:</span><strong id="receiptOrderId">#VS-2026-8412</strong></div>
+          <div><span>Végösszeg:</span><strong id="receiptTotal">0 Ft</strong></div>
+          <div><span>Becsült érkezés:</span><strong>1–2 munkanap</strong></div>
+        </div>
+        <button class="btn btn-gold btn-lg" id="finishOrderBtn">VISSZA A WEBSHOPBA</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
