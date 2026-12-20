@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="st2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5F6F8"/>
+      <stop offset="100%" stop-color="#E2E5EB"/>
+    </linearGradient>
+    <linearGradient id="sportBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2A2F3D"/>
+      <stop offset="100%" stop-color="#11131A"/>
+    </linearGradient>
+    <pattern id="meshPat" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="1.4" fill="#ffffff" fill-opacity="0.1"/>
+    </pattern>
+    <filter id="bsh2" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#000000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#st2)"/>
+
+  <g filter="url(#bsh2)" transform="translate(115, 130)">
+    <path d="M32 46 L338 46 L364 316 L216 316 L185 232 L154 316 L6 316 Z" fill="url(#sportBody)"/>
+    <!-- Side Mesh Panels -->
+    <path d="M32 46 L78 46 L68 316 L6 316 Z" fill="url(#meshPat)"/>
+    <path d="M292 46 L338 46 L364 316 L302 316 Z" fill="url(#meshPat)"/>
+    <!-- Crimson Performance Seams -->
+    <path d="M78 52 L68 312" stroke="#E11D48" stroke-width="3"/>
+    <path d="M292 52 L302 312" stroke="#E11D48" stroke-width="3"/>
+    <path d="M150 96 Q185 150 220 96 L212 222 Q185 238 158 222 Z" fill="none" stroke="#E11D48" stroke-width="2.2"/>
+    <!-- Waistband -->
+    <rect x="28" y="0" width="314" height="48" rx="6" fill="#0B0C10"/>
+    <rect x="28" y="42" width="314" height="5" fill="#E11D48"/>
+    <text x="185" y="29" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="6">VICTOR SECRET</text>
+  </g>
+</svg>

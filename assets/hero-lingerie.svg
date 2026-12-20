@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="68%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#4A102B" stop-opacity="0.95"/>
+      <stop offset="48%" stop-color="#1A0B14" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#09070B"/>
+    </radialGradient>
+    <linearGradient id="stripeDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#140D12"/>
+      <stop offset="100%" stop-color="#09070B"/>
+    </linearGradient>
+    <linearGradient id="pinkStripe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F9A8D4"/>
+      <stop offset="50%" stop-color="#F472B6"/>
+      <stop offset="100%" stop-color="#DB2777"/>
+    </linearGradient>
+    <linearGradient id="goldFoil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF3C4"/>
+      <stop offset="45%" stop-color="#E5C17B"/>
+      <stop offset="100%" stop-color="#9A722A"/>
+    </linearGradient>
+    <linearGradient id="silkDrape" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF6BA3" stop-opacity="0.45"/>
+      <stop offset="45%" stop-color="#E11D48" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#1F0B16" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="glassBottle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE4F0" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#F472B6" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#831843" stop-opacity="0.9"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="26" stdDeviation="24" flood-color="#000000" flood-opacity="0.7"/>
+    </filter>
+    <pattern id="vsStripes" width="44" height="44" patternUnits="userSpaceOnUse">
+      <rect width="22" height="44" fill="#181016"/>
+      <rect x="22" width="22" height="44" fill="#EC4899" fill-opacity="0.88"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#bgGlow)"/>
+
+  <!-- Flowing Silk Ribbon Waves -->
+  <path d="M-40 520 C 260 390, 520 630, 820 420 C 980 310, 1100 350, 1240 240 L 1240 720 L -40 720 Z" fill="url(#silkDrape)"/>
+  <path d="M420 720 C 560 510, 740 550, 940 360 C 1060 245, 1140 250, 1240 160" stroke="#F9A8D4" stroke-opacity="0.22" stroke-width="3" fill="none"/>
+
+  <!-- Reflective Marble Plinth -->
+  <ellipse cx="835" cy="575" rx="310" ry="42" fill="#060408" opacity="0.92"/>
+  <ellipse cx="835" cy="568" rx="285" ry="32" fill="none" stroke="url(#goldFoil)" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <!-- Signature Striped VS Gift Box -->
+  <g filter="url(#softShadow)" transform="translate(655, 215)">
+    <rect x="0" y="75" width="330" height="245" rx="14" fill="url(#vsStripes)" stroke="url(#goldFoil)" stroke-width="2"/>
+    <rect x="-12" y="42" width="354" height="58" rx="12" fill="#120B10" stroke="url(#goldFoil)" stroke-width="2"/>
+    <!-- Satin Ribbon -->
+    <rect x="142" y="42" width="46" height="278" fill="#0B070A" stroke="url(#goldFoil)" stroke-width="1.2"/>
+    <!-- Bow -->
+    <path d="M165 44 C115 -10, 55 12, 95 44 Z" fill="#1A1016" stroke="url(#goldFoil)" stroke-width="1.8"/>
+    <path d="M165 44 C215 -10, 275 12, 235 44 Z" fill="#1A1016" stroke="url(#goldFoil)" stroke-width="1.8"/>
+    <circle cx="165" cy="44" r="14" fill="url(#goldFoil)"/>
+    <!-- Gold Plaque -->
+    <rect x="92" y="158" width="146" height="56" rx="8" fill="#0C080B" stroke="url(#goldFoil)" stroke-width="1.5"/>
+    <text x="165" y="184" text-anchor="middle" fill="#FCE7F3" font-family="Georgia, serif" font-size="14" font-weight="700" letter-spacing="3">VICTOR</text>
+    <text x="165" y="202" text-anchor="middle" fill="#E5C17B" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="4">SECRET</text>
+  </g>
+
+  <!-- Luxury Silk Perfume Accent Bottle -->
+  <g filter="url(#softShadow)" transform="translate(555, 340)">
+    <rect x="26" y="0" width="38" height="28" rx="5" fill="url(#goldFoil)"/>
+    <rect x="34" y="28" width="22" height="14" fill="#E5C17B"/>
+    <polygon points="15,42 75,42 88,165 2,165" fill="url(#glassBottle)" stroke="#FCE7F3" stroke-opacity="0.65" stroke-width="1.5"/>
+    <rect x="22" y="84" width="46" height="36" rx="4" fill="#0D080C" fill-opacity="0.78" stroke="url(#goldFoil)" stroke-width="1"/>
+    <text x="45" y="106" text-anchor="middle" fill="#F9A8D4" font-family="Georgia, serif" font-size="11" font-weight="700" letter-spacing="2">VS</text>
+  </g>
+</svg>

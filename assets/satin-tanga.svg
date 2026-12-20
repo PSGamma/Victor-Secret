@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="stage4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDF7F9"/>
+      <stop offset="100%" stop-color="#EEDCE5"/>
+    </linearGradient>
+    <linearGradient id="crimsonSatin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FB7185"/>
+      <stop offset="45%" stop-color="#BE123C"/>
+      <stop offset="100%" stop-color="#4C0519"/>
+    </linearGradient>
+    <filter id="sh4" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#4C0519" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#stage4)"/>
+
+  <g filter="url(#sh4)" transform="translate(115, 165)">
+    <!-- Straps -->
+    <path d="M18 36 Q185 68 352 36" stroke="#181217" stroke-width="11" stroke-linecap="round"/>
+    <path d="M22 44 Q185 78 348 44 L318 102 C244 128, 212 186, 198 258 L172 258 C158 186, 126 128, 52 102 Z" fill="url(#crimsonSatin)"/>
+    <!-- Gold Hardware Rings -->
+    <circle cx="38" cy="48" r="9" fill="none" stroke="#E5C17B" stroke-width="3.5"/>
+    <circle cx="332" cy="48" r="9" fill="none" stroke="#E5C17B" stroke-width="3.5"/>
+    <!-- Waistband Detail -->
+    <path d="M22 40 Q185 74 348 40 L342 66 Q185 98 28 66 Z" fill="#181217"/>
+    <text x="185" y="71" text-anchor="middle" fill="#FCE7F3" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="5">VICTOR SECRET</text>
+  </g>
+</svg>

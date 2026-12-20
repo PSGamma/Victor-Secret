@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="st6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5F6F8"/>
+      <stop offset="100%" stop-color="#E4E7EC"/>
+    </linearGradient>
+    <linearGradient id="tankW" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E5E7EB"/>
+    </linearGradient>
+    <linearGradient id="tankB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#27272A"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+    <filter id="bsh6" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#000000" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#st6)"/>
+
+  <!-- White Tank (Back Right) -->
+  <g filter="url(#bsh6)" transform="translate(230, 82)">
+    <path d="M55 0 L95 0 C95 55, 130 92, 165 92 C200 92, 235 55, 235 0 L275 0 L275 110 C252 145, 250 205, 265 245 L265 420 L65 420 L65 245 C80 205, 78 145, 55 110 Z" fill="url(#tankW)"/>
+  </g>
+
+  <!-- Black Tank (Front Left) -->
+  <g filter="url(#bsh6)" transform="translate(65, 102)">
+    <path d="M55 0 L95 0 C95 55, 130 92, 165 92 C200 92, 235 55, 235 0 L275 0 L275 110 C252 145, 250 205, 265 245 L265 420 L65 420 L65 245 C80 205, 78 145, 55 110 Z" fill="url(#tankB)"/>
+    <text x="165" y="160" text-anchor="middle" fill="#E5C17B" font-family="Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="4">VICTOR SECRET</text>
+  </g>
+</svg>
