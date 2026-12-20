@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="st1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5F6F8"/>
+      <stop offset="100%" stop-color="#E4E7EC"/>
+    </linearGradient>
+    <linearGradient id="bxSlate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="bxNavy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="bxNoir" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#27272A"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+    <linearGradient id="gBand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D4AF37"/>
+      <stop offset="50%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#A17C1B"/>
+    </linearGradient>
+    <filter id="bsh1" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#000000" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#st1)"/>
+
+  <!-- Top Stacked Navy -->
+  <g filter="url(#bsh1)" transform="translate(152, 74)">
+    <rect x="0" y="0" width="296" height="82" rx="10" fill="url(#bxNavy)"/>
+    <rect x="0" y="0" width="296" height="30" rx="6" fill="#0D0F14"/>
+    <text x="148" y="20" text-anchor="middle" fill="#E5C17B" font-family="Arial, sans-serif" font-size="11.5" font-weight="800" letter-spacing="5">VICTOR SECRET</text>
+  </g>
+
+  <!-- Middle Stacked Slate -->
+  <g filter="url(#bsh1)" transform="translate(152, 134)">
+    <rect x="0" y="0" width="296" height="82" rx="10" fill="url(#bxSlate)"/>
+    <rect x="0" y="0" width="296" height="30" rx="6" fill="#111318"/>
+    <text x="148" y="20" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="11.5" font-weight="800" letter-spacing="5">VICTOR SECRET</text>
+  </g>
+
+  <!-- Front Main Obsidian Boxer -->
+  <g filter="url(#bsh1)" transform="translate(120, 198)">
+    <path d="M30 42 L330 42 L352 296 L212 296 L180 220 L148 296 L8 296 Z" fill="url(#bxNoir)"/>
+    <path d="M148 92 Q180 142 212 92 L205 212 Q180 228 155 212 Z" fill="none" stroke="#3F3F46" stroke-width="2.2"/>
+    <rect x="26" y="0" width="308" height="44" rx="6" fill="#0D0E12" stroke="url(#gBand)" stroke-width="1.6"/>
+    <text x="180" y="27" text-anchor="middle" fill="url(#gBand)" font-family="Arial, sans-serif" font-size="14" font-weight="800" letter-spacing="6">VICTOR SECRET</text>
+  </g>
+</svg>
